@@ -1,0 +1,25 @@
+[
+  {
+    "headline": "Shipped ML-driven job recategorisation and dynamic pricing rollout",
+    "highlights": [
+      "Built an auto-moderator that reclassifies misfiled jobs using an ML model, wired into a 50/50 feature-flagged experiment to measure impact on claim value",
+      "Fixed a reference-data mismatch that caused the recategorisation classifier to reject every prediction, and removed a temporary pilot gate ahead of rollout",
+      "Propagated recategorisation annotations through the marketplace's jobs, leads and spans for end-to-end traceability",
+      "Rolled out dynamic pricing across several trade categories via staged shadow-mode calls, then served flips, and retired obsolete shadow traffic",
+      "Enrolled additional trade clusters in AI-driven value-based pricing and migrated an ML prediction service off a legacy cluster onto the production EKS platform",
+      "Reviewed a Thompson-sampling price-variation pipeline: serving policy, lift estimator, Databricks nightly jobs and log-table schema"
+    ],
+    "themes": [
+      "Machine Learning",
+      "Dynamic Pricing",
+      "Experimentation",
+      "Kubernetes",
+      "Databricks"
+    ],
+    "week_of": "2026-10-11",
+    "merged": 10,
+    "reviewed": 9,
+    "repos": 4,
+    "total_merged": 779
+  }
+]

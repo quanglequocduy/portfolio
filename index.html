@@ -71,7 +71,7 @@
 
         <div class="stats" role="list" aria-label="Impact at hipages">
           <div class="stat" role="listitem">
-            <div class="num" data-count="720" data-suffix="+">720+</div>
+            <div class="num" data-count="770" data-suffix="+">770+</div>
             <div class="label">Merged PRs across 20+ repos</div>
           </div>
           <div class="stat" role="listitem">
@@ -96,6 +96,24 @@
     <section id="now">
       <div class="container">
         <!-- WEEKLY:START -->
+        <div class="section-head reveal">
+          <span class="kicker">Now shipping &middot; auto-updated weekly</span>
+          <h2>Shipped ML-driven job recategorisation and dynamic pricing rollout</h2>
+          <p>Week of <time datetime="2026-10-11">2026-10-11</time> &mdash;
+             <b>10</b> PRs merged across <b>4</b> repos,
+             <b>9</b> PRs reviewed.</p>
+        </div>
+        <article class="project reveal">
+            <ul>
+              <li>Built an auto-moderator that reclassifies misfiled jobs using an ML model, wired into a 50/50 feature-flagged experiment to measure impact on claim value</li>
+              <li>Fixed a reference-data mismatch that caused the recategorisation classifier to reject every prediction, and removed a temporary pilot gate ahead of rollout</li>
+              <li>Propagated recategorisation annotations through the marketplace&#x27;s jobs, leads and spans for end-to-end traceability</li>
+              <li>Rolled out dynamic pricing across several trade categories via staged shadow-mode calls, then served flips, and retired obsolete shadow traffic</li>
+              <li>Enrolled additional trade clusters in AI-driven value-based pricing and migrated an ML prediction service off a legacy cluster onto the production EKS platform</li>
+              <li>Reviewed a Thompson-sampling price-variation pipeline: serving policy, lift estimator, Databricks nightly jobs and log-table schema</li>
+            </ul>
+            <div class="chips"><span class="chip">Machine Learning</span><span class="chip">Dynamic Pricing</span><span class="chip">Experimentation</span><span class="chip">Kubernetes</span><span class="chip">Databricks</span></div>
+        </article>
         <!-- WEEKLY:END -->
       </div>
     </section>
