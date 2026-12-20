@@ -71,7 +71,7 @@
 
         <div class="stats" role="list" aria-label="Impact at hipages">
           <div class="stat" role="listitem">
-            <div class="num" data-count="770" data-suffix="+">770+</div>
+            <div class="num" data-count="900" data-suffix="+">900+</div>
             <div class="label">Merged PRs across 20+ repos</div>
           </div>
           <div class="stat" role="listitem">
@@ -98,22 +98,25 @@
         <!-- WEEKLY:START -->
         <div class="section-head reveal">
           <span class="kicker">Now shipping &middot; auto-updated weekly</span>
-          <h2>Shipped ML-driven job recategorisation and dynamic pricing rollout</h2>
-          <p>Week of <time datetime="2026-10-11">2026-10-11</time> &mdash;
-             <b>10</b> PRs merged across <b>4</b> repos,
-             <b>9</b> PRs reviewed.</p>
+          <h2>Shipped an AI agent that turns one homeowner input into jobs</h2>
+          <p>Week of <time datetime="2026-12-13">2026-12-13</time> &mdash;
+             <b>46</b> PRs merged across <b>3</b> repos,
+             <b>6</b> PRs reviewed.</p>
         </div>
         <article class="project reveal">
             <ul>
-              <li>Built an auto-moderator that reclassifies misfiled jobs using an ML model, wired into a 50/50 feature-flagged experiment to measure impact on claim value</li>
-              <li>Fixed a reference-data mismatch that caused the recategorisation classifier to reject every prediction, and removed a temporary pilot gate ahead of rollout</li>
-              <li>Propagated recategorisation annotations through the marketplace&#x27;s jobs, leads and spans for end-to-end traceability</li>
-              <li>Rolled out dynamic pricing across several trade categories via staged shadow-mode calls, then served flips, and retired obsolete shadow traffic</li>
-              <li>Enrolled additional trade clusters in AI-driven value-based pricing and migrated an ML prediction service off a legacy cluster onto the production EKS platform</li>
-              <li>Reviewed a Thompson-sampling price-variation pipeline: serving policy, lift estimator, Databricks nightly jobs and log-table schema</li>
+              <li>Built an LLM agent that splits free text, PDFs and photos into up to five jobs, with parallel map-reduce reading of 40-page reports</li>
+              <li>Added agent evals: labelled judge cases and a scorecard for task success, pass^k and latency, with JSON-schema-constrained model replies</li>
+              <li>Kept responses under a 10 s target using time budgets, hedged model calls, fallbacks and retries, so failures return 200 instead of 500</li>
+              <li>Built an observability dashboard with per-step latency, SLO tracking, per-job journeys and run charts, plus structured run logging</li>
+              <li>Delivered the agent&#x27;s front-end: tradie-availability counts per job and clarifying questions with one-tap answers in the quote flow</li>
+              <li>Fixed a latent date-rollover bug in a production ML pricing model by computing holidays at runtime, avoiding a retrain</li>
             </ul>
-            <div class="chips"><span class="chip">Machine Learning</span><span class="chip">Dynamic Pricing</span><span class="chip">Experimentation</span><span class="chip">Kubernetes</span><span class="chip">Databricks</span></div>
+            <div class="chips"><span class="chip">LLM agents</span><span class="chip">TypeScript</span><span class="chip">Evals</span><span class="chip">Observability</span><span class="chip">ML pricing</span></div>
         </article>
+        <ul class="week-log reveal">
+          <li><time datetime="2026-10-11">2026-10-11</time> <span>Shipped ML-driven job recategorisation and dynamic pricing rollout</span></li>
+        </ul>
         <!-- WEEKLY:END -->
       </div>
     </section>

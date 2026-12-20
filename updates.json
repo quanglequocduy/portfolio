@@ -1,5 +1,28 @@
 [
   {
+    "headline": "Shipped an AI agent that turns one homeowner input into jobs",
+    "highlights": [
+      "Built an LLM agent that splits free text, PDFs and photos into up to five jobs, with parallel map-reduce reading of 40-page reports",
+      "Added agent evals: labelled judge cases and a scorecard for task success, pass^k and latency, with JSON-schema-constrained model replies",
+      "Kept responses under a 10 s target using time budgets, hedged model calls, fallbacks and retries, so failures return 200 instead of 500",
+      "Built an observability dashboard with per-step latency, SLO tracking, per-job journeys and run charts, plus structured run logging",
+      "Delivered the agent's front-end: tradie-availability counts per job and clarifying questions with one-tap answers in the quote flow",
+      "Fixed a latent date-rollover bug in a production ML pricing model by computing holidays at runtime, avoiding a retrain"
+    ],
+    "themes": [
+      "LLM agents",
+      "TypeScript",
+      "Evals",
+      "Observability",
+      "ML pricing"
+    ],
+    "week_of": "2026-12-13",
+    "merged": 46,
+    "reviewed": 6,
+    "repos": 3,
+    "total_merged": 908
+  },
+  {
     "headline": "Shipped ML-driven job recategorisation and dynamic pricing rollout",
     "highlights": [
       "Built an auto-moderator that reclassifies misfiled jobs using an ML model, wired into a 50/50 feature-flagged experiment to measure impact on claim value",
